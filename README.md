@@ -4,9 +4,9 @@
 
 ## 演示
 
-### 扶手椅｜从手机采集到 AR 遮挡
+### 扶手椅｜连续视角 AR 演示
 
-https://github.com/user-attachments/assets/6834028b-648c-42c7-bfce-66f224962af8
+https://github.com/user-attachments/assets/de22837b-db47-4314-8b1f-0a5048e5923e
 
 ### 办公椅｜Mesh 生成与多视角对齐
 
